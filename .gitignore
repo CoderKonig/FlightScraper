@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Environment variables & API keys
+.env
+*.env
+.env.local
+.env.*.local
+*_API_KEY*
+*api_key*
+*apikey*
+secrets.json
+credentials.json
+
+# Debug files from scraper
+debug_*.png
+debug_*.html
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend
+node_modules/
+frontend/dist/
+frontend/build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Chrome driver
+chromedriver.exe
+chromedriver
+
+# Archive folder (old code for reference)
+backend/archive/
